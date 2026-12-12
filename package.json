@@ -1,0 +1,3 @@
+{ "name": "patient-assistant-demo", "version": "0.1.0", "private": true, "type": "module",
+  "scripts": { "dev": "next dev", "build": "next build", "start": "next start", "five": "node tests/five-messages.mjs", "test": "node tests/emergency.test.mjs && node tests/db-headers.test.mjs" },
+  "dependencies": { "next": "16.5.1", "react": "19.2.0", "react-dom": "19.2.0" } }
