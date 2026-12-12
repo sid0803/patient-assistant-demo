@@ -13,12 +13,12 @@ header h1{font-size:1.05rem;margin:0}header p{margin:2px 0 0;font-size:.8rem;opa
 .m.emergency{border:2px solid var(--warn)}
 form{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line);background:var(--card)}
 input,button{font:inherit}
-input[type=text],input[type=password]{flex:1;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+input[type=text],input[type=password]{flex:1;min-width:0;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
 button{padding:12px 16px;border:0;border-radius:10px;background:var(--teal);color:#fff;cursor:pointer}
 button:disabled{opacity:.5}button:focus-visible,input:focus-visible{outline:3px solid var(--tealdk);outline-offset:2px}
 .foot{font-size:.72rem;text-align:center;padding:4px 12px 10px;background:var(--card);opacity:.8}
 .admin{max-width:1000px;margin:0 auto;padding:16px}.admin h1{font-size:1.2rem}
 .tw{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:760px;font-size:.88rem}
 th,td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
-.b{display:inline-block;padding:2px 8px;border-radius:99px;font-size:.75rem;border:1px solid var(--line);margin-right:4px}
+.b{display:inline-block;padding:2px 8px;border-radius:99px;font-size:.75rem;border:1px solid var(--line);margin:0 4px 4px 0;white-space:nowrap}
 .b.urgent{background:var(--warn);color:#fff;border-color:var(--warn)}.b.human{border-color:var(--amber);color:var(--amber)}.b.sample{border-style:dashed}

@@ -1,1 +1,1 @@
-export default { outputFileTracingIncludes: { '/api/chat': ['./knowledge/**'] } };
+export default { outputFileTracingIncludes: { '/api/chat': ['./knowledge/**'] }, agentRules: false };

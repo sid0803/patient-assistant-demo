@@ -1,14 +1,13 @@
 # SITE KNOWLEDGE (from public rogveda.com pages)
-> Source: public pages (home, How it works / FAQ, terms, privacy, Medical search screen) as reviewed on 11 Dec 2026.
-> Part of this came from a stored copy dated 6 Dec. RE-VERIFY every line against the live site before submitting.
+> Source: public pages (home, `/how-it-works` including FAQ/Terms/Privacy, and `/search?category=Medical`), verified live on 12 Dec 2026.
 > Present marketing figures as "according to the website", never as the assistant's own claims.
 
 ## What Rogveda is
-- A marketplace for medical travel. It describes itself as a marketplace intermediary and says it does not provide medical services directly.
+- A marketplace for medical travel (footer contact: `hello@rogveda.online`). It describes itself as a marketplace intermediary and says it does not provide medical services directly.
 - Website messaging: self-serve, "no agents, no hidden fees". Patients search, compare and book.
-- Service categories seen: Medical, Visa, Recovery Stays, Transport, Diagnostics, Forex, SIM & Connectivity.
-- Search filters: category, city, service/hospital name.
-- Website figures (claims, not verified): 10,000+ patients, 200+ verified hospitals, 15+ countries, 24/7 support, 4.8/5 Trustpilot.
+- Service categories seen: Medical, Hotel & Stay (Recovery stays), Transport, Diagnostics, Forex, SIM & Connectivity; Visa support is also listed in the journey/Why Rogveda copy.
+- Search filters seen on `/search?category=Medical`: Category, City, and sort order (Newest first, Price: low -> high / high -> low).
+- Website figures (claims, not verified): 10,000+ Happy Patients, 200+ Verified Hospitals, 15+ Countries, 24/7 Care & Support, 4.8/5 Trustpilot.
 
 ## Payments and booking (as described on the site)
 - Credits: 100 credits = $1. Payment via Flutterwave (NGN / international cards) or Razorpay (INR / UPI).
