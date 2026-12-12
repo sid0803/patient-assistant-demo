@@ -46,6 +46,8 @@ async function runTool(sid, name, input) {
   return 'unknown tool';
 }
 
+export const maxDuration = 60;
+
 export async function POST(req) {
   const ip = req.headers.get('x-forwarded-for') || 'x';
   const now = Date.now(); const arr = (hits.get(ip) || []).filter((t) => now - t < 60000); arr.push(now); hits.set(ip, arr);
@@ -72,7 +74,7 @@ export async function POST(req) {
   try {
     if (!process.env.GEMINI_API_KEY) throw new Error('missing GEMINI_API_KEY');
     const system = read('system_prompt.md') + '\n\n=== SITE KNOWLEDGE ===\n' + read('site_knowledge.md') + '\n\n=== SAMPLE DATA ===\n' + read('sample_data.md');
-    const model = process.env.GEMINI_MODEL || 'gemini-3.8-flash';
+    const model = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
     let contents = history.map((m) => ({ role: m.role === 'assistant' ? 'model' : 'user', parts: [{ text: m.content }] }));
     let reply = '';
     for (let i = 0; i < 4; i++) {
@@ -98,12 +100,13 @@ export async function POST(req) {
         let out; try { out = await runTool(sid, b.functionCall.name, b.functionCall.args || {}); } catch (e) { out = 'error: ' + e.message; }
         results.push({ functionResponse: { name: b.functionCall.name, response: { result: out } } });
       }
-      contents = [...contents, cand.content, { role: 'function', parts: results }];
+      contents = [...contents, cand.content, { role: 'user', parts: results }];
     }
     reply = reply || FALLBACK;
     await addMessage(sid, 'assistant', reply);
     return Response.json({ reply });
   } catch (e) {
+    console.error('[chat error]', e?.message || e);
     try { await upsertEnquiry({ session_id: sid, needs_human: true, status: 'needs_human', flag_reason: 'Assistant error: handoff' }); } catch {}
     return Response.json({ reply: FALLBACK });
   }
